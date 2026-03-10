@@ -1,29 +1,45 @@
-class employee:
+from encodings.punycode import selective_find
+
+
+class employe:
     def __init__(self, NumPermis,nom,prenom):
         self.NumPermis=NumPermis
         self.nom=nom
         self.prenom=prenom
         self.voiteureService=None
-    def affecter_voiture(selfself,voiture):
-        if self.voitureService==None:
-            if voiture.chauffeur==None:
-                self.voitureService=voiture
-                voiture.chauffeur=self
-        else:
-            print("la voiture contienne déja un chauffeur")
-        else:
-            print("le chauffeur a déja une voiture de service")
-    def retirer_voiture(self):
-        if self.voitureService=None
-           self.voitureService.chauffeur=None
-           self.voitureService=None
-        else:
-           print("la voiture est déja libre")
-    def afficherInformation(self):
-           print(f"l'employee {self.nom} {self.prenom} qui contient numéro de permis"{self.NumPermis}")
-           if self.voitureService=None:
-           print (f"le chauffeur possede la voiture : {self.voitureService.matricule}")
-        else:
-           print("il n'a pas de voiture pour l'instant")
-           
+def afficherInformations(self):
+    print("Employe")
+    print("Numero permis :", self.numeroPermis)
+    print("Nom :", self.nom)
+    print("Prenom :", self.prenom)
+
+    if self.voitureService is not None:
+        print("Voiture service :", self.voitureService.matricule)
+    else:
+        print("Aucune voiture service")
+def affecterVoiture(self,voiture):
+      if self.voitureService!=None:
+             print("Erreur:employe a deja une voiture")
+             return
+      if voiture.chauffeur!=None:
+             print("Erreur:voiture deja affectee")
+             return
+      self.voitureService=voiture
+      voiture.chauffeur=selective_find(  print("Voiture affectee avec succes"))
+def retirerVoiture(self):
+    if self.voitureService==None:
+        print("Aucune voiture a retirer")
+        return
+    voiture=self.voitureService
+    self.voitureService=None
+    voiture.chauffeur=None
+    print("Voiture retiree avec succes")
+class Voiture:
+    def __init__(self,matricule,annee,marque,kilometrage):
+        self.matricule=matricule
+        self.annee=annee
+        self.marque=marque
+        self.kilometrage=kilometrage
+        self.chauffeur=None
+
 
