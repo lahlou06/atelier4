@@ -85,5 +85,9 @@ e1.retirerVoiture()
 e1.afficherInformations()
 v1.afficherInformations()
 
+print("Test erreur voiture deja affectee")
+
+e3.affecterVoiture(v2)
+
 
 
