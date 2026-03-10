@@ -58,5 +58,15 @@ e3=employe("P003","Dubois","Sarah")
 v1=Voiture("AAA111",2020,"Toyota",40000)
 v2=Voiture("BBB222",2021,"Honda",30000)
 v3=Voiture("CCC333",2022,"Ford",20000)
+print("Debut")
+e1.afficherInformations()
+e2.afficherInformations()
+e3.afficherInformations()
+
+v1.afficherInformations()
+v2.afficherInformations()
+v3.afficherInformations()
+
+
 
 
