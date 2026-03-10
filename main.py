@@ -51,5 +51,12 @@ def afficherInformations(self):
         print("Chauffeur:",self.chauffeur.nom,self.chauffeur.prenom)
     else:
         print("Aucun chauffeur")
+e1=employe("P001","Benali","Karim")
+e2=employe("P002","Lahlou","Lachi")
+e3=employe("P003","Dubois","Sarah")
+
+v1=Voiture("AAA111",2020,"Toyota",40000)
+v2=Voiture("BBB222",2021,"Honda",30000)
+v3=Voiture("CCC333",2022,"Ford",20000)
 
 
