@@ -78,7 +78,12 @@ e2.afficherInformations()
 
 v1.afficherInformations()
 v2.afficherInformations()
+print("Retirer voiture")
 
+e1.retirerVoiture()
+
+e1.afficherInformations()
+v1.afficherInformations()
 
 
 
